@@ -1,17 +1,22 @@
 {
   "schemaVersion": 1,
-  "version": "1.8.0",
-  "versionCode": 136,
-  "publishedAt": "2026-12-12T17:36:02+08:00",
-  "notes": "1. 新增「铁匠之路」自动收菜\n2. 新增帐号云同步\n3. 支持以太英雄\n4. 优化配装性能\n",
-  "releaseUrl": "https://github.com/RexQian/e7bot-scanner-releases/releases/tag/android-v1.8.0",
+  "version": "1.8.1",
+  "versionCode": 137,
+  "publishedAt": "2026-12-12T21:16:20+08:00",
+  "notes": "支持国服「铁匠之路」收菜\n",
+  "releaseUrl": "https://github.com/RexQian/e7bot-scanner-releases/releases/tag/android-v1.8.1",
   "apk": {
-    "name": "e7bot-scanner-android-1.8.0.apk",
-    "url": "https://github.com/RexQian/e7bot-scanner-releases/releases/download/android-v1.8.0/e7bot-scanner-android-1.8.0.apk",
-    "sha256": "97c600168a5002b50c601c534a7bb09f02b328e2dda86f9635f7e226486c888e",
-    "sizeBytes": 28956376
+    "name": "e7bot-scanner-android-1.8.1.apk",
+    "url": "https://github.com/RexQian/e7bot-scanner-releases/releases/download/android-v1.8.1/e7bot-scanner-android-1.8.1.apk",
+    "sha256": "6f821f0f5ba9303fb76773c4b26ebc489721cca1669df93ae7f934bbb93d2fd8",
+    "sizeBytes": 28956496
   },
   "history": [
+    {
+      "version": "1.8.0",
+      "versionCode": 136,
+      "notes": "1. 新增「铁匠之路」自动收菜\n2. 新增帐号云同步\n3. 支持以太英雄\n4. 优化配装性能\n"
+    },
     {
       "version": "1.7.0",
       "versionCode": 135,
@@ -26,11 +31,6 @@
       "version": "1.6.3",
       "versionCode": 133,
       "notes": "修复部分分辨率下秘密商店统计浮窗遮挡商店标题和返回按钮的问题。\n"
-    },
-    {
-      "version": "1.6.2",
-      "versionCode": 132,
-      "notes": "支持国服自动应用配装。\n"
     }
   ]
 }
